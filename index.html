@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Monster Energy – Ultra, Lo-Carb and the original green can</title>
+<meta name="description" content="Monster Energy drinks: Ultra Vice Guava, Ultra White, Ultra Rosá, Lo-Carb and the original green can. Delivered across the UK from £1.99 a can." />
+<meta name="theme-color" content="#000000" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" type="image/png" href="/favicon.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="/assets/index-_z8uyAyz.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C1-ArxMi.css">
+<link rel="canonical" href="https://nitro-energy-soheil.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monster Energy">
+<meta property="og:title" content="Monster Energy | Website by Soheil Sohrabi">
+<meta property="og:description" content="3D site for Monster Energy: a Three.js can that follows the scroll.">
+<meta property="og:url" content="https://nitro-energy-soheil.netlify.app/">
+<meta property="og:image" content="https://soheilsohrabi.com/assets/og/nitro-energy.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Monster Energy website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monster Energy | Website by Soheil Sohrabi">
+<meta name="twitter:description" content="3D site for Monster Energy: a Three.js can that follows the scroll.">
+<meta name="twitter:image" content="https://soheilsohrabi.com/assets/og/nitro-energy.jpg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="glow" aria-hidden="true"></div>
+<svg class="waves" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+  <path pathLength="1" d="M980 -60C900 180 960 420 860 640S760 900 700 980"/>
+  <path pathLength="1" d="M1080 -60C1010 200 1060 430 970 660S880 900 830 980"/>
+  <path pathLength="1" d="M1180 -60C1120 220 1160 440 1080 680S1000 900 960 980"/>
+  <path pathLength="1" d="M-60 690C240 520 520 820 860 610S1300 330 1500 380"/>
+  <path pathLength="1" class="hot" d="M-60 230C200 330 340 90 560 170S880 420 1500 120"/>
+</svg>
+
+<header class="nav">
+  <a href="#top" class="logo">MONSTER <span>ENERGY</span></a>
+  <nav id="menu" aria-label="Main"><a href="#why">Why Ultra</a><a href="#story">Story</a><a href="#flavours">Flavours</a><a href="#shop">Shop</a></nav>
+  <button class="cart-btn" aria-label="Open basket" aria-controls="cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-2 9H7L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><b id="count">0</b></button>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <p class="huge" aria-hidden="true">MONSTER</p>
+    <div class="hero-txt">
+      <h1>Monster Energy <span>Unleash the beast</span></h1>
+      <p>Ultra zero sugar, Lo-Carb and the original green can. Five flavours, from £1.99.</p>
+      <div class="row"><a href="#shop" class="btn ghost">Shop packs</a><a href="#why" class="link">What's inside ↓</a></div>
+    </div>
+    <div class="hero-pick">
+      <p class="lbl">Choose flavour</p>
+      <div class="dots" role="group" aria-label="Flavour"></div>
+      <p class="hp-price"><b class="fprice">£2.19</b><span class="fname">Monster Energy</span></p>
+      <button class="btn" id="hAdd">Add a can</button>
+    </div>
+    <p class="drag-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4"/></svg>Drag to spin</p>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="tk-in"><span>Unleash the beast</span><i></i><span>Zero sugar</span><i></i><span>150 mg caffeine</span><i></i><span>Ultra</span><i></i><span>Since 2002</span><i></i><span>Lo-Carb</span><i></i><span>The green can</span><i></i><span>Unleash the beast</span><i></i><span>Zero sugar</span><i></i><span>150 mg caffeine</span><i></i><span>Ultra</span><i></i><span>Since 2002</span><i></i><span>Lo-Carb</span><i></i><span>The green can</span><i></i></div></div>
+  <section class="why" id="why">
+    <div class="wrap why-grid">
+      <div class="why-txt">
+        <h2>What’s in <span>an Ultra</span></h2>
+        <ul class="facts">
+          <li><b data-n="150">150</b><small>mg</small><span>caffeine per 500 ml can</span></li>
+          <li><b data-n="0">0</b><small>g</small><span>sugar, sweetened with sweeteners</span></li>
+          <li><b data-n="11">11</b><small>kcal</small><span>per 500 ml can</span></li>
+          <li><b data-n="500">500</b><small>ml</small><span>with taurine, ginseng, L-carnitine and B vitamins</span></li>
+        </ul>
+        <p class="note">High caffeine content. Not recommended for children, pregnant or breastfeeding women or people sensitive to caffeine.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-txt">
+        <h2>Since 2002 <span>Unleashed</span></h2>
+        <ol class="years">
+          <li><b>2002</b><span>The first green can goes on sale in California.</span></li>
+          <li><b>2012</b><span>Ultra arrives: the zero-sugar range, starting with the white can.</span></li>
+          <li><b>2015</b><span>A partnership with The Coca-Cola Company takes the claw to more countries.</span></li>
+          <li><b>Now</b><span>Monster backs riders and players in football, motorsport and action sports.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="flav" id="flavours">
+    <div class="wrap flav-grid">
+      <div class="flav-txt">
+        <h2>Five <span>flavours</span></h2>
+        <div class="tabs" role="tablist" aria-label="Flavour"></div>
+        <div class="flav-card" aria-live="polite">
+          <h3 id="fName">Monster Energy</h3>
+          <p id="fTaste">The original green can: sweet, tart and big.</p>
+          <dl><div><dt>Caffeine</dt><dd id="fCaf">160 mg</dd></div><div><dt>Intensity</dt><dd id="fInt">High</dd></div><div><dt>Price</dt><dd id="fPrice">£2.19</dd></div></dl>
+          <button class="btn" id="addFlav">Add a can to basket</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker alt" aria-hidden="true"><div class="tk-in"><span>Five flavours</span><i></i><span>Free UK delivery over £20</span><i></i><span>Mix any pack</span><i></i><span>12-pack £18.99</span><i></i><span>Unleash the beast</span><i></i><span>Five flavours</span><i></i><span>Free UK delivery over £20</span><i></i><span>Mix any pack</span><i></i><span>12-pack £18.99</span><i></i><span>Unleash the beast</span><i></i></div></div>
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <h2>Shop <span>packs</span></h2>
+      <p class="sub">Free UK delivery over £20. Mix flavours in any pack.</p>
+      <div class="shop-flav"><span>Packs of</span><div class="dots" role="group" aria-label="Flavour"></div><b class="fname">Monster Energy</b></div>
+      <div class="packs">
+        <article class="pack"><h3>Single</h3><p class="pp">£<b>1.99</b>–2.29</p><p>One 500 ml can, try any flavour.</p><button class="btn ghost full" data-pack="single">Add single</button></article>
+        <article class="pack hot"><span class="badge">Best value</span><h3>12-pack</h3><p class="pp">£<b>18.99</b></p><p>£1.58 a can. Pick up to three flavours.</p><button class="btn full" data-pack="twelve">Add 12-pack</button></article>
+        <article class="pack"><h3>4-pack</h3><p class="pp">£<b>6.99</b></p><p>£1.75 a can. Same flavour or mixed.</p><button class="btn ghost full" data-pack="four">Add 4-pack</button></article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside class="cart" id="cart" aria-label="Basket" hidden>
+  <div class="cart-in">
+    <header><h2>Basket</h2><button class="x" aria-label="Close basket">×</button></header>
+    <p class="empty" id="empty">Your basket is empty. Pick a flavour or a pack to start.</p>
+    <ul id="lines"></ul>
+    <div class="tot"><span>Delivery</span><b id="ship">£3.49</b></div>
+    <div class="tot big"><span>Total</span><b id="total">£0.00</b></div>
+    <p class="free" id="free"></p>
+    <button class="btn full" id="checkout">Checkout</button>
+    <p class="done" id="done" hidden>Demo checkout: order saved in this browser. No payment taken.</p>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">MONSTER <span>ENERGY</span></p>
+    <p>Monster Energy, the claw mark and can designs are trademarks of Monster Energy Company, used under licence. Site built by Soheil Sohrabi. Prices are examples; checkout is a demo and takes no payment.</p>
+    <p class="cred">Layout based on “3d Animation Energy Drink Website” by AyzZTheDesigner, <a href="https://www.figma.com/community/file/1418200323564410726" rel="noopener">Figma Community</a>, CC BY 4.0. 3D can built with Three.js.</p>
+  </div>
+</footer>
+</body>
+</html>
